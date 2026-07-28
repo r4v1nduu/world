@@ -1,0 +1,35 @@
+{
+	"Version": 1,
+	"WorldDescription":
+	{
+		"islandId": "BB0441C19BC54A37D7986AF984875075",
+		"WorldName": "ehh",
+		"CreationTime": 6.3920661465176998e+17,
+		"WorldPresetType": "Medium",
+		"WorldSettings":
+		{
+			"BoolParameters":
+			{
+				"{\"TagName\": \"WDS.Parameter.Coop.SharedQuests\"}": true,
+				"{\"TagName\": \"WDS.Parameter.EasyExplore\"}": false
+			},
+			"FloatParameters":
+			{
+				"{\"TagName\": \"WDS.Parameter.MobHealthMultiplier\"}": 1,
+				"{\"TagName\": \"WDS.Parameter.MobDamageMultiplier\"}": 1,
+				"{\"TagName\": \"WDS.Parameter.ShipsHealthMultiplier\"}": 1,
+				"{\"TagName\": \"WDS.Parameter.ShipsDamageMultiplier\"}": 1,
+				"{\"TagName\": \"WDS.Parameter.BoardingDifficultyMultiplier\"}": 1,
+				"{\"TagName\": \"WDS.Parameter.Coop.StatsCorrectionModifier\"}": 1,
+				"{\"TagName\": \"WDS.Parameter.Coop.ShipStatsCorrectionModifier\"}": 0
+			},
+			"TagParameters":
+			{
+				"{\"TagName\": \"WDS.Parameter.CombatDifficulty\"}":
+				{
+					"TagName": "WDS.Parameter.CombatDifficulty.Normal"
+				}
+			}
+		}
+	}
+}
